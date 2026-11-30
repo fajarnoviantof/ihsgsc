@@ -1,27 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-11-30 10:11:16",
-  "started_at": "2026-11-30 09:59:43",
-  "finished_at": "2026-11-30 10:11:16",
-  "duration_seconds": 692.2,
-  "duration_text": "11m 32s",
+  "generated_at": "2026-11-30 13:26:46",
+  "started_at": "2026-11-30 13:17:00",
+  "finished_at": "2026-11-30 13:26:46",
+  "duration_seconds": 586.2,
+  "duration_text": "9m 46s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 43,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "OMRE.JK",
-      "ob_range": "970-960",
-      "sl": 959,
-      "sl_pct": 1.1,
-      "tp": 1020.0,
-      "tp_pct": 5.2,
-      "rr": 4.9,
-      "distance": 3.09,
-      "bos_age": 2,
-      "ob_size": 1.0,
-      "score": 83.31
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
