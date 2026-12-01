@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 02:37:29",
+  "updated_at": "2026-12-01 17:35:30",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,100 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "17:00",
+      "generated_at": "2026-12-01 17:35:30",
+      "candidates": 4,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "7m 18s",
+      "data": [
+        {
+          "ticker": "DMAS.JK",
+          "price": 169.0,
+          "spike_ratio": 1.88,
+          "hist_age": "+1",
+          "macd_hist": 0.05,
+          "value": "8.46B",
+          "ema20": 166.18,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "UNTR.JK",
+          "price": 24700.0,
+          "spike_ratio": 3.5,
+          "hist_age": "+1",
+          "macd_hist": 53.76,
+          "value": "84.49B",
+          "ema20": 23931.54,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "BDMN.JK",
+          "price": 4750.0,
+          "spike_ratio": 0.9,
+          "hist_age": "+5",
+          "macd_hist": 6.38,
+          "value": "7.10B",
+          "ema20": 4711.89,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "MEDC.JK",
+          "price": 1245.0,
+          "spike_ratio": 0.9,
+          "hist_age": "+6",
+          "macd_hist": 15.71,
+          "value": "82.64B",
+          "ema20": 1229.6,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "17:00",
+      "generated_at": "2026-12-01 17:28:11",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 43,
+      "duration_text": "12m 45s",
+      "data": [
+        {
+          "ticker": "CMRY.JK",
+          "ob_range": "4140-4120",
+          "sl": 4119,
+          "sl_pct": 0.5,
+          "tp": 4440.0,
+          "tp_pct": 7.2,
+          "rr": 14.8,
+          "distance": 4.83,
+          "bos_age": 1,
+          "ob_size": 0.46,
+          "score": 89.97
+        },
+        {
+          "ticker": "TGUK.JK",
+          "ob_range": "83-75",
+          "sl": 74,
+          "sl_pct": 9.8,
+          "tp": 133.0,
+          "tp_pct": 60.2,
+          "rr": 6.13,
+          "distance": 3.61,
+          "bos_age": 7,
+          "ob_size": 9.3,
+          "score": 70.26
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "13:00",
