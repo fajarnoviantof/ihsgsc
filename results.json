@@ -1,40 +1,40 @@
 {
   "status": "success",
-  "generated_at": "2026-12-01 17:28:11",
-  "started_at": "2026-12-01 17:15:26",
-  "finished_at": "2026-12-01 17:28:11",
-  "duration_seconds": 765.0,
-  "duration_text": "12m 45s",
+  "generated_at": "2026-12-04 18:01:56",
+  "started_at": "2026-12-04 17:50:47",
+  "finished_at": "2026-12-04 18:01:56",
+  "duration_seconds": 668.7,
+  "duration_text": "11m 8s",
   "total_tickers": 962,
   "processed": 962,
-  "errors": 43,
+  "errors": 44,
   "candidates": 2,
   "data": [
+    {
+      "ticker": "GOLD.JK",
+      "ob_range": "252-250",
+      "sl": 249,
+      "sl_pct": 0.8,
+      "tp": 276.0,
+      "tp_pct": 9.5,
+      "rr": 11.75,
+      "distance": 2.38,
+      "bos_age": 3,
+      "ob_size": 0.78,
+      "score": 93.03
+    },
     {
       "ticker": "CMRY.JK",
       "ob_range": "4140-4120",
       "sl": 4119,
       "sl_pct": 0.5,
-      "tp": 4440.0,
-      "tp_pct": 7.2,
-      "rr": 14.8,
-      "distance": 4.83,
-      "bos_age": 1,
-      "ob_size": 0.46,
-      "score": 89.97
-    },
-    {
-      "ticker": "TGUK.JK",
-      "ob_range": "83-75",
-      "sl": 74,
-      "sl_pct": 9.8,
-      "tp": 133.0,
-      "tp_pct": 60.2,
-      "rr": 6.13,
-      "distance": 3.61,
-      "bos_age": 7,
-      "ob_size": 9.3,
-      "score": 70.26
+      "tp": 4190.0,
+      "tp_pct": 1.2,
+      "rr": 2.47,
+      "distance": 3.86,
+      "bos_age": 4,
+      "ob_size": 0.47,
+      "score": 69.81
     }
   ]
 }

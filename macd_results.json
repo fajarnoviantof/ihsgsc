@@ -1,58 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-01 17:35:30",
-  "started_at": "2026-12-01 17:28:12",
-  "finished_at": "2026-12-01 17:35:30",
-  "duration_seconds": 438.3,
-  "duration_text": "7m 18s",
+  "generated_at": "2026-12-04 18:08:39",
+  "started_at": "2026-12-04 18:01:56",
+  "finished_at": "2026-12-04 18:08:39",
+  "duration_seconds": 403.2,
+  "duration_text": "6m 43s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 4,
-  "data": [
-    {
-      "ticker": "DMAS.JK",
-      "price": 169.0,
-      "spike_ratio": 1.88,
-      "hist_age": "+1",
-      "macd_hist": 0.05,
-      "value": "8.46B",
-      "ema20": 166.18,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    },
-    {
-      "ticker": "UNTR.JK",
-      "price": 24700.0,
-      "spike_ratio": 3.5,
-      "hist_age": "+1",
-      "macd_hist": 53.76,
-      "value": "84.49B",
-      "ema20": 23931.54,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    },
-    {
-      "ticker": "BDMN.JK",
-      "price": 4750.0,
-      "spike_ratio": 0.9,
-      "hist_age": "+5",
-      "macd_hist": 6.38,
-      "value": "7.10B",
-      "ema20": 4711.89,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    },
-    {
-      "ticker": "MEDC.JK",
-      "price": 1245.0,
-      "spike_ratio": 0.9,
-      "hist_age": "+6",
-      "macd_hist": 15.71,
-      "value": "82.64B",
-      "ema20": 1229.6,
-      "ema20_break_age": "+1",
-      "quality": "HIGH"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
