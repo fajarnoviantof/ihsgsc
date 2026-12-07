@@ -1,10 +1,10 @@
 {
   "status": "success",
   "trigger": "schedule",
-  "current_slot": "13:00",
-  "finished_at": "2026-12-07 13:35:13",
+  "current_slot": null,
+  "finished_at": "2026-12-08 03:02:46",
   "ob": {
-    "status": "success",
+    "status": "skipped",
     "generated_at": "2026-12-07 13:28:55",
     "processed": 962,
     "total_tickers": 962,
@@ -13,7 +13,7 @@
     "duration_text": "10m 1s"
   },
   "macd": {
-    "status": "success",
+    "status": "skipped",
     "generated_at": "2026-12-07 13:35:13",
     "processed": 962,
     "total_tickers": 962,
