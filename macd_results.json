@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "generated_at": "2026-12-07 10:12:04",
-  "started_at": "2026-12-07 10:05:47",
-  "finished_at": "2026-12-07 10:12:04",
-  "duration_seconds": 377.4,
+  "generated_at": "2026-12-07 13:35:13",
+  "started_at": "2026-12-07 13:28:55",
+  "finished_at": "2026-12-07 13:35:13",
+  "duration_seconds": 377.6,
   "duration_text": "6m 17s",
   "total_tickers": 962,
   "processed": 962,
@@ -12,12 +12,12 @@
   "data": [
     {
       "ticker": "CFIN.JK",
-      "price": 376.0,
-      "spike_ratio": 22.33,
+      "price": 372.0,
+      "spike_ratio": 20.1,
       "hist_age": "+1",
-      "macd_hist": 2.67,
-      "value": "5.39B",
-      "ema20": 340.78,
+      "macd_hist": 2.42,
+      "value": "7.27B",
+      "ema20": 340.4,
       "ema20_break_age": "+1",
       "quality": "MED"
     }
