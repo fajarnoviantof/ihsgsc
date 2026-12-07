@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:59:31",
+  "updated_at": "2026-12-07 10:12:04",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,80 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "10:00",
+      "generated_at": "2026-12-07 10:12:04",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "6m 17s",
+      "data": [
+        {
+          "ticker": "CFIN.JK",
+          "price": 376.0,
+          "spike_ratio": 22.33,
+          "hist_age": "+1",
+          "macd_hist": 2.67,
+          "value": "5.39B",
+          "ema20": 340.78,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "10:00",
+      "generated_at": "2026-12-07 10:05:46",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 44,
+      "duration_text": "10m 16s",
+      "data": [
+        {
+          "ticker": "GOLD.JK",
+          "ob_range": "252-250",
+          "sl": 249,
+          "sl_pct": 0.8,
+          "tp": 276.0,
+          "tp_pct": 9.5,
+          "rr": 11.75,
+          "distance": 2.38,
+          "bos_age": 4,
+          "ob_size": 0.78,
+          "score": 92.03
+        },
+        {
+          "ticker": "LIVE.JK",
+          "ob_range": "103-99",
+          "sl": 98,
+          "sl_pct": 4.0,
+          "tp": 115.0,
+          "tp_pct": 11.7,
+          "rr": 2.94,
+          "distance": 4.85,
+          "bos_age": 1,
+          "ob_size": 3.7,
+          "score": 86.49
+        },
+        {
+          "ticker": "PIPA.JK",
+          "ob_range": "82-78",
+          "sl": 77,
+          "sl_pct": 5.0,
+          "tp": 98.0,
+          "tp_pct": 19.5,
+          "rr": 3.92,
+          "distance": 4.88,
+          "bos_age": 2,
+          "ob_size": 4.65,
+          "score": 83.49
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "17:00",
