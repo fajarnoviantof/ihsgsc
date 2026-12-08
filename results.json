@@ -1,15 +1,41 @@
 {
   "status": "success",
-  "generated_at": "2026-12-07 13:28:55",
-  "started_at": "2026-12-07 13:18:53",
-  "finished_at": "2026-12-07 13:28:55",
-  "duration_seconds": 601.5,
-  "duration_text": "10m 1s",
+  "generated_at": "2026-12-08 14:28:43",
+  "started_at": "2026-12-08 14:18:59",
+  "finished_at": "2026-12-08 14:28:43",
+  "duration_seconds": 584.5,
+  "duration_text": "9m 44s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 44,
-  "candidates": 1,
+  "candidates": 3,
   "data": [
+    {
+      "ticker": "BOBA.JK",
+      "ob_range": "168-162",
+      "sl": 161,
+      "sl_pct": 3.6,
+      "tp": 185.0,
+      "tp_pct": 10.1,
+      "rr": 2.78,
+      "distance": 2.98,
+      "bos_age": 1,
+      "ob_size": 3.47,
+      "score": 88.91
+    },
+    {
+      "ticker": "NATO.JK",
+      "ob_range": "925-915",
+      "sl": 914,
+      "sl_pct": 1.1,
+      "tp": 990.0,
+      "tp_pct": 7.0,
+      "rr": 6.39,
+      "distance": 4.32,
+      "bos_age": 1,
+      "ob_size": 1.04,
+      "score": 88.63
+    },
     {
       "ticker": "LIVE.JK",
       "ob_range": "103-99",
@@ -18,10 +44,10 @@
       "tp": 115.0,
       "tp_pct": 11.7,
       "rr": 2.94,
-      "distance": 3.88,
-      "bos_age": 1,
-      "ob_size": 3.74,
-      "score": 87.42
+      "distance": 2.91,
+      "bos_age": 2,
+      "ob_size": 3.77,
+      "score": 87.36
     }
   ]
 }

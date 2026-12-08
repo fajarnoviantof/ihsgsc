@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 03:02:46",
+  "updated_at": "2026-12-08 14:34:39",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,80 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "14:00",
+      "generated_at": "2026-12-08 14:34:38",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "5m 54s",
+      "data": [
+        {
+          "ticker": "PPRO.JK",
+          "price": 14.0,
+          "spike_ratio": 8.92,
+          "hist_age": "+1",
+          "macd_hist": 0.06,
+          "value": "6.97B",
+          "ema20": 13.45,
+          "ema20_break_age": "+1",
+          "quality": "LOW"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "14:00",
+      "generated_at": "2026-12-08 14:28:43",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 44,
+      "duration_text": "9m 44s",
+      "data": [
+        {
+          "ticker": "BOBA.JK",
+          "ob_range": "168-162",
+          "sl": 161,
+          "sl_pct": 3.6,
+          "tp": 185.0,
+          "tp_pct": 10.1,
+          "rr": 2.78,
+          "distance": 2.98,
+          "bos_age": 1,
+          "ob_size": 3.47,
+          "score": 88.91
+        },
+        {
+          "ticker": "NATO.JK",
+          "ob_range": "925-915",
+          "sl": 914,
+          "sl_pct": 1.1,
+          "tp": 990.0,
+          "tp_pct": 7.0,
+          "rr": 6.39,
+          "distance": 4.32,
+          "bos_age": 1,
+          "ob_size": 1.04,
+          "score": 88.63
+        },
+        {
+          "ticker": "LIVE.JK",
+          "ob_range": "103-99",
+          "sl": 98,
+          "sl_pct": 4.0,
+          "tp": 115.0,
+          "tp_pct": 11.7,
+          "rr": 2.94,
+          "distance": 2.91,
+          "bos_age": 2,
+          "ob_size": 3.77,
+          "score": 87.36
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "13:00",
