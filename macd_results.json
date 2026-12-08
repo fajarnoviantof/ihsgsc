@@ -1,25 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-12-08 14:34:38",
-  "started_at": "2026-12-08 14:28:44",
-  "finished_at": "2026-12-08 14:34:38",
-  "duration_seconds": 354.5,
-  "duration_text": "5m 54s",
+  "generated_at": "2026-12-08 17:09:19",
+  "started_at": "2026-12-08 17:03:07",
+  "finished_at": "2026-12-08 17:09:19",
+  "duration_seconds": 372.2,
+  "duration_text": "6m 12s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
   "candidates": 1,
   "data": [
     {
-      "ticker": "PPRO.JK",
-      "price": 14.0,
-      "spike_ratio": 8.92,
-      "hist_age": "+1",
-      "macd_hist": 0.06,
-      "value": "6.97B",
-      "ema20": 13.45,
+      "ticker": "PART.JK",
+      "price": 87.0,
+      "spike_ratio": 2.11,
+      "hist_age": "+6",
+      "macd_hist": 1.27,
+      "value": "6.27B",
+      "ema20": 85.88,
       "ema20_break_age": "+1",
-      "quality": "LOW"
+      "quality": "MED"
     }
   ]
 }
