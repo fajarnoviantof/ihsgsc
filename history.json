@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 04:45:22",
+  "updated_at": "2026-12-09 13:34:17",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,106 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "13:00",
+      "generated_at": "2026-12-09 13:34:17",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "7m 21s",
+      "data": [
+        {
+          "ticker": "STRK.JK",
+          "price": 94.0,
+          "spike_ratio": 2.68,
+          "hist_age": "+1",
+          "macd_hist": 0.1,
+          "value": "12.35B",
+          "ema20": 92.0,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "13:00",
+      "generated_at": "2026-12-09 13:26:55",
+      "candidates": 5,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 45,
+      "duration_text": "12m 48s",
+      "data": [
+        {
+          "ticker": "ARTA.JK",
+          "ob_range": "2300-2290",
+          "sl": 2289,
+          "sl_pct": 0.4,
+          "tp": 2500.0,
+          "tp_pct": 8.7,
+          "rr": 19.77,
+          "distance": 4.78,
+          "bos_age": 3,
+          "ob_size": 0.41,
+          "score": 91.37
+        },
+        {
+          "ticker": "LIVE.JK",
+          "ob_range": "103-99",
+          "sl": 98,
+          "sl_pct": 4.0,
+          "tp": 115.0,
+          "tp_pct": 11.7,
+          "rr": 2.94,
+          "distance": 0.97,
+          "bos_age": 3,
+          "ob_size": 3.85,
+          "score": 88.22
+        },
+        {
+          "ticker": "ADRO.JK",
+          "ob_range": "2370-2320",
+          "sl": 2319,
+          "sl_pct": 2.1,
+          "tp": 2630.0,
+          "tp_pct": 11.0,
+          "rr": 5.1,
+          "distance": 1.69,
+          "bos_age": 6,
+          "ob_size": 2.07,
+          "score": 88.09
+        },
+        {
+          "ticker": "SMSM.JK",
+          "ob_range": "1630-1600",
+          "sl": 1599,
+          "sl_pct": 1.9,
+          "tp": 1720.0,
+          "tp_pct": 5.5,
+          "rr": 2.94,
+          "distance": 3.07,
+          "bos_age": 8,
+          "ob_size": 1.79,
+          "score": 76.82
+        },
+        {
+          "ticker": "PSDN.JK",
+          "ob_range": "106-96",
+          "sl": 95,
+          "sl_pct": 9.6,
+          "tp": 183.0,
+          "tp_pct": 72.6,
+          "rr": 7.55,
+          "distance": 4.72,
+          "bos_age": 8,
+          "ob_size": 9.01,
+          "score": 68.65
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "17:00",
