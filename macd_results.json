@@ -1,25 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-09 13:34:17",
-  "started_at": "2026-12-09 13:26:55",
-  "finished_at": "2026-12-09 13:34:17",
-  "duration_seconds": 441.9,
-  "duration_text": "7m 21s",
+  "generated_at": "2026-12-09 17:00:04",
+  "started_at": "2026-12-09 16:54:15",
+  "finished_at": "2026-12-09 17:00:04",
+  "duration_seconds": 348.6,
+  "duration_text": "5m 48s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "STRK.JK",
-      "price": 94.0,
-      "spike_ratio": 2.68,
-      "hist_age": "+1",
-      "macd_hist": 0.1,
-      "value": "12.35B",
-      "ema20": 92.0,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }

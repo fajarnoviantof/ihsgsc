@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 13:34:17",
+  "updated_at": "2026-12-09 17:00:04",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,94 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "17:00",
+      "generated_at": "2026-12-09 17:00:04",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "5m 48s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "16:00",
+      "generated_at": "2026-12-09 16:54:15",
+      "candidates": 5,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 45,
+      "duration_text": "9m 23s",
+      "data": [
+        {
+          "ticker": "ARTA.JK",
+          "ob_range": "2300-2290",
+          "sl": 2289,
+          "sl_pct": 0.4,
+          "tp": 2500.0,
+          "tp_pct": 8.7,
+          "rr": 19.77,
+          "distance": 3.91,
+          "bos_age": 4,
+          "ob_size": 0.42,
+          "score": 91.23
+        },
+        {
+          "ticker": "ADRO.JK",
+          "ob_range": "2370-2320",
+          "sl": 2319,
+          "sl_pct": 2.1,
+          "tp": 2630.0,
+          "tp_pct": 11.0,
+          "rr": 5.1,
+          "distance": 1.69,
+          "bos_age": 6,
+          "ob_size": 2.07,
+          "score": 88.09
+        },
+        {
+          "ticker": "NATO.JK",
+          "ob_range": "925-915",
+          "sl": 914,
+          "sl_pct": 1.1,
+          "tp": 990.0,
+          "tp_pct": 7.0,
+          "rr": 6.39,
+          "distance": 4.86,
+          "bos_age": 2,
+          "ob_size": 1.03,
+          "score": 87.1
+        },
+        {
+          "ticker": "PIPA.JK",
+          "ob_range": "82-78",
+          "sl": 77,
+          "sl_pct": 5.0,
+          "tp": 98.0,
+          "tp_pct": 19.5,
+          "rr": 3.92,
+          "distance": 3.66,
+          "bos_age": 4,
+          "ob_size": 4.71,
+          "score": 82.65
+        },
+        {
+          "ticker": "SMSM.JK",
+          "ob_range": "1630-1600",
+          "sl": 1599,
+          "sl_pct": 1.9,
+          "tp": 1720.0,
+          "tp_pct": 5.5,
+          "rr": 2.94,
+          "distance": 1.84,
+          "bos_age": 8,
+          "ob_size": 1.81,
+          "score": 78.03
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "13:00",
