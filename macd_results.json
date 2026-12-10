@@ -1,13 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-12-09 17:00:04",
-  "started_at": "2026-12-09 16:54:15",
-  "finished_at": "2026-12-09 17:00:04",
-  "duration_seconds": 348.6,
-  "duration_text": "5m 48s",
+  "generated_at": "2026-12-10 17:18:20",
+  "started_at": "2026-12-10 17:12:01",
+  "finished_at": "2026-12-10 17:18:20",
+  "duration_seconds": 378.4,
+  "duration_text": "6m 18s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 1,
+  "data": [
+    {
+      "ticker": "HEAL.JK",
+      "price": 498.0,
+      "spike_ratio": 8.74,
+      "hist_age": "+1",
+      "macd_hist": 1.54,
+      "value": "38.38B",
+      "ema20": 479.94,
+      "ema20_break_age": "+1",
+      "quality": "LOW"
+    }
+  ]
 }
