@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:23:40",
+  "updated_at": "2026-12-16 16:57:36",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,54 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "16:00",
+      "generated_at": "2026-12-16 16:57:36",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "6m 46s",
+      "data": [
+        {
+          "ticker": "FILM.JK",
+          "price": 286.0,
+          "spike_ratio": 4.62,
+          "hist_age": "+2",
+          "macd_hist": 6.0,
+          "value": "27.00B",
+          "ema20": 259.93,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "16:00",
+      "generated_at": "2026-12-16 16:50:49",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 46,
+      "duration_text": "12m 0s",
+      "data": [
+        {
+          "ticker": "NATO.JK",
+          "ob_range": "925-915",
+          "sl": 914,
+          "sl_pct": 1.1,
+          "tp": 1010.0,
+          "tp_pct": 9.2,
+          "rr": 8.35,
+          "distance": 2.7,
+          "bos_age": 7,
+          "ob_size": 1.05,
+          "score": 88.15
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "16:00",
