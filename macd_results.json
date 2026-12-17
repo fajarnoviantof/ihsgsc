@@ -1,25 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-16 16:57:36",
-  "started_at": "2026-12-16 16:50:49",
-  "finished_at": "2026-12-16 16:57:36",
-  "duration_seconds": 406.6,
-  "duration_text": "6m 46s",
+  "generated_at": "2026-12-17 12:01:47",
+  "started_at": "2026-12-17 11:54:44",
+  "finished_at": "2026-12-17 12:01:47",
+  "duration_seconds": 423.2,
+  "duration_text": "7m 3s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "FILM.JK",
-      "price": 286.0,
-      "spike_ratio": 4.62,
-      "hist_age": "+2",
-      "macd_hist": 6.0,
-      "value": "27.00B",
-      "ema20": 259.93,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
