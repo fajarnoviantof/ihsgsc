@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:02:46",
+  "updated_at": "2026-12-18 11:17:36",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,40 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "11:00",
+      "generated_at": "2026-12-18 11:17:36",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "7m 22s",
+      "data": [
+        {
+          "ticker": "GTRA.JK",
+          "price": 272.0,
+          "spike_ratio": 4.84,
+          "hist_age": "+1",
+          "macd_hist": 0.71,
+          "value": "5.14B",
+          "ema20": 255.1,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "11:00",
+      "generated_at": "2026-12-18 11:10:13",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 46,
+      "duration_text": "11m 36s",
+      "data": []
+    },
     {
       "scanner": "SMC OB",
       "slot": "11:00",

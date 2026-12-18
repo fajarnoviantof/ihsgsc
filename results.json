@@ -1,27 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-17 11:54:44",
-  "started_at": "2026-12-17 11:42:44",
-  "finished_at": "2026-12-17 11:54:44",
-  "duration_seconds": 719.1,
-  "duration_text": "11m 59s",
+  "generated_at": "2026-12-18 11:10:13",
+  "started_at": "2026-12-18 10:58:37",
+  "finished_at": "2026-12-18 11:10:13",
+  "duration_seconds": 696.0,
+  "duration_text": "11m 36s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 46,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "NATO.JK",
-      "ob_range": "925-915",
-      "sl": 914,
-      "sl_pct": 1.1,
-      "tp": 1010.0,
-      "tp_pct": 9.2,
-      "rr": 8.35,
-      "distance": 3.24,
-      "bos_age": 8,
-      "ob_size": 1.05,
-      "score": 86.61
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
