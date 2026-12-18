@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "generated_at": "2026-12-18 11:17:36",
-  "started_at": "2026-12-18 11:10:14",
-  "finished_at": "2026-12-18 11:17:36",
-  "duration_seconds": 442.2,
-  "duration_text": "7m 22s",
+  "generated_at": "2026-12-18 17:43:25",
+  "started_at": "2026-12-18 17:37:03",
+  "finished_at": "2026-12-18 17:43:25",
+  "duration_seconds": 381.7,
+  "duration_text": "6m 21s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
@@ -12,14 +12,14 @@
   "data": [
     {
       "ticker": "GTRA.JK",
-      "price": 272.0,
-      "spike_ratio": 4.84,
+      "price": 282.0,
+      "spike_ratio": 7.04,
       "hist_age": "+1",
-      "macd_hist": 0.71,
-      "value": "5.14B",
-      "ema20": 255.1,
+      "macd_hist": 1.34,
+      "value": "7.40B",
+      "ema20": 256.05,
       "ema20_break_age": "+1",
-      "quality": "MED"
+      "quality": "LOW"
     }
   ]
 }
