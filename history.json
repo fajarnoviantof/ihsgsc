@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 07:47:14",
+  "updated_at": "2026-12-21 11:16:22",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,42 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "11:00",
+      "generated_at": "2026-12-21 11:16:22",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "5m 57s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "11:00",
+      "generated_at": "2026-12-21 11:10:24",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 48,
+      "duration_text": "9m 56s",
+      "data": [
+        {
+          "ticker": "PUDP.JK",
+          "ob_range": "212-208",
+          "sl": 207,
+          "sl_pct": 1.9,
+          "tp": 222.0,
+          "tp_pct": 4.7,
+          "rr": 2.46,
+          "distance": 0.94,
+          "bos_age": 1,
+          "ob_size": 1.87,
+          "score": 83.43
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "17:00",
@@ -1571,42 +1607,6 @@
           "ob_size": 1.47,
           "score": 87.94
         },
-        {
-          "ticker": "MERI.JK",
-          "ob_range": "87-85",
-          "sl": 84,
-          "sl_pct": 2.3,
-          "tp": 92.0,
-          "tp_pct": 5.8,
-          "rr": 2.46,
-          "distance": 1.15,
-          "bos_age": 2,
-          "ob_size": 2.27,
-          "score": 84.49
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "10:00",
-      "generated_at": "2026-11-20 10:00:49",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "7m 30s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "09:00",
-      "generated_at": "2026-11-20 09:53:18",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 43,
-      "duration_text": "11m 45s",
-      "data": [
         {
           "ticker": "MERI.JK",
           "ob_range": "87-85",
