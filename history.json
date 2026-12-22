@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:41:15",
+  "updated_at": "2026-12-22 10:12:56",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,51 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "10:00",
+      "generated_at": "2026-12-22 10:12:56",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "6m 35s",
+      "data": [
+        {
+          "ticker": "INCO.JK",
+          "price": 3610.0,
+          "spike_ratio": 1.04,
+          "hist_age": "+1",
+          "macd_hist": 4.62,
+          "value": "5.54B",
+          "ema20": 3557.45,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "TAPG.JK",
+          "price": 1725.0,
+          "spike_ratio": 2.19,
+          "hist_age": "+2",
+          "macd_hist": 4.95,
+          "value": "7.13B",
+          "ema20": 1706.15,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "10:00",
+      "generated_at": "2026-12-22 10:06:19",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 48,
+      "duration_text": "10m 37s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",

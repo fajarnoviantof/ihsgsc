@@ -1,13 +1,36 @@
 {
   "status": "success",
-  "generated_at": "2026-12-21 11:16:22",
-  "started_at": "2026-12-21 11:10:24",
-  "finished_at": "2026-12-21 11:16:22",
-  "duration_seconds": 357.9,
-  "duration_text": "5m 57s",
+  "generated_at": "2026-12-22 10:12:56",
+  "started_at": "2026-12-22 10:06:20",
+  "finished_at": "2026-12-22 10:12:56",
+  "duration_seconds": 395.6,
+  "duration_text": "6m 35s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 2,
+  "data": [
+    {
+      "ticker": "INCO.JK",
+      "price": 3610.0,
+      "spike_ratio": 1.04,
+      "hist_age": "+1",
+      "macd_hist": 4.62,
+      "value": "5.54B",
+      "ema20": 3557.45,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    },
+    {
+      "ticker": "TAPG.JK",
+      "price": 1725.0,
+      "spike_ratio": 2.19,
+      "hist_age": "+2",
+      "macd_hist": 4.95,
+      "value": "7.13B",
+      "ema20": 1706.15,
+      "ema20_break_age": "+1",
+      "quality": "HIGH"
+    }
+  ]
 }
