@@ -1,36 +1,58 @@
 {
   "status": "success",
-  "generated_at": "2026-12-22 10:12:56",
-  "started_at": "2026-12-22 10:06:20",
-  "finished_at": "2026-12-22 10:12:56",
-  "duration_seconds": 395.6,
-  "duration_text": "6m 35s",
+  "generated_at": "2026-12-23 12:08:03",
+  "started_at": "2026-12-23 12:01:37",
+  "finished_at": "2026-12-23 12:08:03",
+  "duration_seconds": 386.1,
+  "duration_text": "6m 26s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 2,
+  "candidates": 4,
   "data": [
     {
-      "ticker": "INCO.JK",
-      "price": 3610.0,
-      "spike_ratio": 1.04,
+      "ticker": "SINI.JK",
+      "price": 8800.0,
+      "spike_ratio": 0.89,
       "hist_age": "+1",
-      "macd_hist": 4.62,
-      "value": "5.54B",
-      "ema20": 3557.45,
+      "macd_hist": 20.04,
+      "value": "24.38B",
+      "ema20": 8752.26,
       "ema20_break_age": "+1",
       "quality": "MED"
     },
     {
-      "ticker": "TAPG.JK",
-      "price": 1725.0,
-      "spike_ratio": 2.19,
-      "hist_age": "+2",
-      "macd_hist": 4.95,
-      "value": "7.13B",
-      "ema20": 1706.15,
+      "ticker": "PKPK.JK",
+      "price": 7125.0,
+      "spike_ratio": 12.36,
+      "hist_age": "+1",
+      "macd_hist": 0.43,
+      "value": "21.51B",
+      "ema20": 6488.88,
       "ema20_break_age": "+1",
-      "quality": "HIGH"
+      "quality": "LOW"
+    },
+    {
+      "ticker": "FOLK.JK",
+      "price": 83.0,
+      "spike_ratio": 0.96,
+      "hist_age": "+3",
+      "macd_hist": 0.65,
+      "value": "10.69B",
+      "ema20": 82.88,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    },
+    {
+      "ticker": "NCKL.JK",
+      "price": 675.0,
+      "spike_ratio": 2.15,
+      "hist_age": "+3",
+      "macd_hist": 1.53,
+      "value": "8.84B",
+      "ema20": 674.79,
+      "ema20_break_age": "+1",
+      "quality": "MED"
     }
   ]
 }
