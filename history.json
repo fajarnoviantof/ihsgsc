@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 09:18:51",
+  "updated_at": "2026-12-24 12:14:17",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -1662,17 +1662,6 @@
           "score": 84.38
         }
       ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "09:00",
-      "generated_at": "2026-11-23 09:20:30",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "6m 37s",
-      "data": []
     }
   ]
 }
