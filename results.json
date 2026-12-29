@@ -1,27 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-28 12:02:08",
-  "started_at": "2026-12-28 11:51:34",
-  "finished_at": "2026-12-28 12:02:08",
-  "duration_seconds": 633.8,
-  "duration_text": "10m 33s",
+  "generated_at": "2026-12-29 11:14:43",
+  "started_at": "2026-12-29 11:02:39",
+  "finished_at": "2026-12-29 11:14:43",
+  "duration_seconds": 724.6,
+  "duration_text": "12m 4s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 47,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "ALDO.JK",
-      "ob_range": "1690-1630",
-      "sl": 1628,
-      "sl_pct": 3.6,
-      "tp": 2310.0,
-      "tp_pct": 36.7,
-      "rr": 10.14,
-      "distance": 0.89,
-      "bos_age": 9,
-      "ob_size": 3.52,
-      "score": 82.97
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }

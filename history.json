@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 20:55:10",
+  "updated_at": "2026-12-29 11:21:34",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,40 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "11:00",
+      "generated_at": "2026-12-29 11:21:34",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "6m 50s",
+      "data": [
+        {
+          "ticker": "BBRI.JK",
+          "price": 3000.0,
+          "spike_ratio": 0.54,
+          "hist_age": "+1",
+          "macd_hist": 0.94,
+          "value": "143.25B",
+          "ema20": 2984.94,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "11:00",
+      "generated_at": "2026-12-29 11:14:43",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "12m 4s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",
