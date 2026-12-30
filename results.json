@@ -1,13 +1,27 @@
 {
   "status": "success",
-  "generated_at": "2026-12-29 11:14:43",
-  "started_at": "2026-12-29 11:02:39",
-  "finished_at": "2026-12-29 11:14:43",
-  "duration_seconds": 724.6,
-  "duration_text": "12m 4s",
+  "generated_at": "2026-12-30 09:30:08",
+  "started_at": "2026-12-30 09:18:09",
+  "finished_at": "2026-12-30 09:30:08",
+  "duration_seconds": 719.3,
+  "duration_text": "11m 59s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 47,
-  "candidates": 0,
-  "data": []
+  "candidates": 1,
+  "data": [
+    {
+      "ticker": "ULTJ.JK",
+      "ob_range": "1985-1970",
+      "sl": 1969,
+      "sl_pct": 0.8,
+      "tp": 2020.0,
+      "tp_pct": 1.8,
+      "rr": 2.29,
+      "distance": 2.27,
+      "bos_age": 1,
+      "ob_size": 0.74,
+      "score": 75.5
+    }
+  ]
 }

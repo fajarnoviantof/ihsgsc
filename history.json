@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 21:49:15",
+  "updated_at": "2026-12-30 09:36:55",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,42 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "09:00",
+      "generated_at": "2026-12-30 09:36:54",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "6m 45s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "09:00",
+      "generated_at": "2026-12-30 09:30:08",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "11m 59s",
+      "data": [
+        {
+          "ticker": "ULTJ.JK",
+          "ob_range": "1985-1970",
+          "sl": 1969,
+          "sl_pct": 0.8,
+          "tp": 2020.0,
+          "tp_pct": 1.8,
+          "rr": 2.29,
+          "distance": 2.27,
+          "bos_age": 1,
+          "ob_size": 0.74,
+          "score": 75.5
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",

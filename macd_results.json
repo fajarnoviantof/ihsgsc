@@ -1,25 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-29 11:21:34",
-  "started_at": "2026-12-29 11:14:44",
-  "finished_at": "2026-12-29 11:21:34",
-  "duration_seconds": 410.1,
-  "duration_text": "6m 50s",
+  "generated_at": "2026-12-30 09:36:54",
+  "started_at": "2026-12-30 09:30:08",
+  "finished_at": "2026-12-30 09:36:54",
+  "duration_seconds": 405.8,
+  "duration_text": "6m 45s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "BBRI.JK",
-      "price": 3000.0,
-      "spike_ratio": 0.54,
-      "hist_age": "+1",
-      "macd_hist": 0.94,
-      "value": "143.25B",
-      "ema20": 2984.94,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
