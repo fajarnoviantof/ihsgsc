@@ -1,13 +1,47 @@
 {
   "status": "success",
-  "generated_at": "2026-12-30 09:36:54",
-  "started_at": "2026-12-30 09:30:08",
-  "finished_at": "2026-12-30 09:36:54",
-  "duration_seconds": 405.8,
-  "duration_text": "6m 45s",
+  "generated_at": "2026-12-30 12:18:44",
+  "started_at": "2026-12-30 12:11:42",
+  "finished_at": "2026-12-30 12:18:44",
+  "duration_seconds": 422.3,
+  "duration_text": "7m 2s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 3,
+  "data": [
+    {
+      "ticker": "HUMI.JK",
+      "price": 79.0,
+      "spike_ratio": 4.92,
+      "hist_age": "+1",
+      "macd_hist": 0.1,
+      "value": "21.25B",
+      "ema20": 77.0,
+      "ema20_break_age": "+1",
+      "quality": "LOW"
+    },
+    {
+      "ticker": "TAPG.JK",
+      "price": 1755.0,
+      "spike_ratio": 1.96,
+      "hist_age": "+6",
+      "macd_hist": 11.08,
+      "value": "9.73B",
+      "ema20": 1708.13,
+      "ema20_break_age": "+1",
+      "quality": "HIGH"
+    },
+    {
+      "ticker": "TPIA.JK",
+      "price": 1340.0,
+      "spike_ratio": 3.87,
+      "hist_age": "+6",
+      "macd_hist": 12.54,
+      "value": "188.10B",
+      "ema20": 1264.56,
+      "ema20_break_age": "+1",
+      "quality": "LOW"
+    }
+  ]
 }
