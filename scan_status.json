@@ -1,24 +1,24 @@
 {
   "status": "success",
   "trigger": "schedule",
-  "current_slot": null,
-  "finished_at": "2026-12-31 20:05:33",
+  "current_slot": "09:00",
+  "finished_at": "2027-01-01 09:31:32",
   "ob": {
-    "status": "skipped",
-    "generated_at": "2026-12-30 12:11:41",
+    "status": "success",
+    "generated_at": "2027-01-01 09:25:32",
     "processed": 962,
     "total_tickers": 962,
     "candidates": 1,
     "errors": 47,
-    "duration_text": "12m 10s"
+    "duration_text": "9m 34s"
   },
   "macd": {
-    "status": "skipped",
-    "generated_at": "2026-12-30 12:18:44",
+    "status": "success",
+    "generated_at": "2027-01-01 09:31:32",
     "processed": 962,
     "total_tickers": 962,
     "candidates": 3,
     "errors": 0,
-    "duration_text": "7m 2s"
+    "duration_text": "5m 59s"
   }
 }

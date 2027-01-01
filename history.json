@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 20:05:33",
+  "updated_at": "2027-01-01 09:31:32",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,76 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "09:00",
+      "generated_at": "2027-01-01 09:31:32",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "5m 59s",
+      "data": [
+        {
+          "ticker": "HUMI.JK",
+          "price": 78.0,
+          "spike_ratio": 4.3,
+          "hist_age": "+1",
+          "macd_hist": 0.04,
+          "value": "25.07B",
+          "ema20": 76.91,
+          "ema20_break_age": "+1",
+          "quality": "LOW"
+        },
+        {
+          "ticker": "TAPG.JK",
+          "price": 1805.0,
+          "spike_ratio": 3.74,
+          "hist_age": "+6",
+          "macd_hist": 14.27,
+          "value": "33.23B",
+          "ema20": 1712.89,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "TPIA.JK",
+          "price": 1355.0,
+          "spike_ratio": 4.34,
+          "hist_age": "+6",
+          "macd_hist": 13.5,
+          "value": "335.09B",
+          "ema20": 1265.99,
+          "ema20_break_age": "+1",
+          "quality": "LOW"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "09:00",
+      "generated_at": "2027-01-01 09:25:32",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "9m 34s",
+      "data": [
+        {
+          "ticker": "ULTJ.JK",
+          "ob_range": "1985-1970",
+          "sl": 1969,
+          "sl_pct": 0.8,
+          "tp": 2020.0,
+          "tp_pct": 1.8,
+          "rr": 2.29,
+          "distance": 2.27,
+          "bos_age": 1,
+          "ob_size": 0.74,
+          "score": 75.5
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "09:00",
